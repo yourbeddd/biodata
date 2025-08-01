@@ -1,0 +1,35 @@
+[
+    {
+        "nama" : "Zaki Nuraqli",
+        "umur" : "17",
+        "Agama" : "Islam",
+        "tanggal lahir" : "27-07-2008",
+        "alamat" :{
+            "jalan" : "Sukamenak",
+            "komplek" : "Permata Kopo"
+            },
+        
+        "hobi" :[
+            "Mendengarkan Musik",
+            "Memainkan Alat Musik",
+            "Bermain Game",
+            "Membaca Kitab Suci",
+            "Membantu Orang Yang Kesusahan",
+            "Bergotong Royong",
+            "Sholat Ke Masjid",
+            "Selalu Menghindari Kenakalan",
+            "Orang Baik"
+        ],
+
+        "social media" : {
+             " Instagram " : "@yourbeddd",
+             " Discord " : "@yourbeddd",
+             " Mchat " : "@yourbeddd",
+             " Tiktok " : "@yourbeddd",
+             " Line " : "@yourbeddd",
+             " Snapchat " : "@yourbeddd",
+             " Whatsaap " : "@yourbeddd"
+
+        }
+    }
+]
